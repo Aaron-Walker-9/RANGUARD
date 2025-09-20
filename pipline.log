@@ -1,0 +1,1096 @@
+2025-09-01 14:35:29,215 [INFO] Dataset Import complete
+2025-09-01 14:35:29,217 [INFO] Training LSTM-AE
+2025-09-01 14:35:29,228 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-01 14:35:29,230 [INFO] Creating sequences
+2025-09-01 14:35:29,233 [INFO] Sequences complete
+2025-09-01 14:35:29,241 [INFO] Building model
+2025-09-01 14:35:29,325 [WARNING] From c:\ProgramData\anaconda3\Lib\site-packages\keras\src\backend.py:1398: The name tf.executing_eagerly_outside_functions is deprecated. Please use tf.compat.v1.executing_eagerly_outside_functions instead.
+
+2025-09-01 14:35:29,579 [WARNING] From c:\ProgramData\anaconda3\Lib\site-packages\keras\src\optimizers\__init__.py:309: The name tf.train.Optimizer is deprecated. Please use tf.compat.v1.train.Optimizer instead.
+
+2025-09-01 14:35:29,587 [INFO] Model built
+2025-09-01 14:35:29,873 [WARNING] From c:\ProgramData\anaconda3\Lib\site-packages\keras\src\utils\tf_utils.py:492: The name tf.ragged.RaggedTensorValue is deprecated. Please use tf.compat.v1.ragged.RaggedTensorValue instead.
+
+2025-09-01 14:36:32,423 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-01 14:36:32,423 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-01 14:36:32,424 [INFO] Creating sequences
+2025-09-01 14:36:32,427 [INFO] Sequences complete
+2025-09-01 14:36:32,434 [INFO] Building model
+2025-09-01 14:36:32,570 [INFO] Model built
+2025-09-01 14:38:52,117 [INFO] Dataset Import complete
+2025-09-01 14:38:52,117 [INFO] Training LSTM-AE
+2025-09-01 14:38:52,129 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-01 14:38:52,129 [INFO] Creating sequences
+2025-09-01 14:38:52,131 [INFO] Sequences complete
+2025-09-01 14:38:52,137 [INFO] Building model
+2025-09-01 14:38:52,366 [INFO] Model built
+2025-09-01 14:39:50,077 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-01 14:39:50,077 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-01 14:39:50,078 [INFO] Creating sequences
+2025-09-01 14:39:50,080 [INFO] Sequences complete
+2025-09-01 14:39:50,084 [INFO] Building model
+2025-09-01 14:39:50,113 [INFO] Model built
+2025-09-19 15:55:25,854 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 15:55:25,914 [INFO] Training LSTM-AE
+2025-09-19 15:55:25,931 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 15:55:25,933 [INFO] Creating sequences
+2025-09-19 15:55:25,938 [INFO] Sequences complete
+2025-09-19 15:55:25,949 [INFO] Building model
+2025-09-19 15:55:26,123 [INFO] Model built
+2025-09-19 15:57:14,931 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 15:57:14,931 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 15:57:14,981 [INFO] Training LSTM-AE
+2025-09-19 15:57:14,989 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 15:57:14,991 [INFO] Creating sequences
+2025-09-19 15:57:14,995 [INFO] Sequences complete
+2025-09-19 15:57:15,004 [INFO] Building model
+2025-09-19 15:57:15,056 [INFO] Model built
+2025-09-19 15:59:03,207 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 15:59:03,207 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 15:59:03,260 [INFO] Training LSTM-AE
+2025-09-19 15:59:03,268 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 15:59:03,269 [INFO] Creating sequences
+2025-09-19 15:59:03,273 [INFO] Sequences complete
+2025-09-19 15:59:03,285 [INFO] Building model
+2025-09-19 15:59:03,341 [INFO] Model built
+2025-09-19 16:00:51,984 [ERROR] Error processing anomaly_dataset2.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 16:00:51,984 [INFO] --------------- Ranguard Run Complete ---------------
+2025-09-19 16:05:01,460 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 16:05:01,500 [INFO] Training LSTM-AE
+2025-09-19 16:05:01,514 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 16:05:01,515 [INFO] Creating sequences
+2025-09-19 16:05:01,519 [INFO] Sequences complete
+2025-09-19 16:05:01,528 [INFO] Building model
+2025-09-19 16:05:01,620 [INFO] Model built
+2025-09-19 16:06:51,278 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 16:06:51,278 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 16:06:51,329 [INFO] Training LSTM-AE
+2025-09-19 16:06:51,336 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 16:06:51,338 [INFO] Creating sequences
+2025-09-19 16:06:51,342 [INFO] Sequences complete
+2025-09-19 16:06:51,351 [INFO] Building model
+2025-09-19 16:06:51,401 [INFO] Model built
+2025-09-19 16:08:39,084 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 16:08:39,094 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 16:08:39,134 [INFO] Training LSTM-AE
+2025-09-19 16:08:39,147 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 16:08:39,148 [INFO] Creating sequences
+2025-09-19 16:08:39,153 [INFO] Sequences complete
+2025-09-19 16:08:39,164 [INFO] Building model
+2025-09-19 16:08:39,216 [INFO] Model built
+2025-09-19 16:10:25,958 [ERROR] Error processing anomaly_dataset2.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 16:10:25,968 [INFO] --------------- Ranguard Run Complete ---------------
+2025-09-19 19:17:46,285 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:17:46,339 [INFO] Training LSTM-AE
+2025-09-19 19:17:46,350 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:17:46,351 [INFO] Creating sequences
+2025-09-19 19:17:46,356 [INFO] Sequences complete
+2025-09-19 19:17:46,365 [INFO] Building model
+2025-09-19 19:17:46,478 [INFO] Model built
+2025-09-19 19:19:40,939 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:19:40,947 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 19:19:40,991 [INFO] Training LSTM-AE
+2025-09-19 19:19:41,003 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:19:41,004 [INFO] Creating sequences
+2025-09-19 19:19:41,007 [INFO] Sequences complete
+2025-09-19 19:19:41,018 [INFO] Building model
+2025-09-19 19:19:41,075 [INFO] Model built
+2025-09-19 19:21:36,017 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:21:36,021 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 19:21:36,071 [INFO] Training LSTM-AE
+2025-09-19 19:21:36,081 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:21:36,082 [INFO] Creating sequences
+2025-09-19 19:21:36,090 [INFO] Sequences complete
+2025-09-19 19:21:36,100 [INFO] Building model
+2025-09-19 19:21:36,158 [INFO] Model built
+2025-09-19 19:23:33,493 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:23:33,543 [INFO] Training LSTM-AE
+2025-09-19 19:23:33,550 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:23:33,552 [INFO] Creating sequences
+2025-09-19 19:23:33,557 [INFO] Sequences complete
+2025-09-19 19:23:33,568 [INFO] Building model
+2025-09-19 19:23:33,688 [INFO] Model built
+2025-09-19 19:25:18,295 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:25:18,345 [INFO] Training LSTM-AE
+2025-09-19 19:25:18,355 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:25:18,356 [INFO] Creating sequences
+2025-09-19 19:25:18,360 [INFO] Sequences complete
+2025-09-19 19:25:18,369 [INFO] Building model
+2025-09-19 19:25:18,465 [INFO] Model built
+2025-09-19 19:27:08,210 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:27:08,215 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 19:27:08,275 [INFO] Training LSTM-AE
+2025-09-19 19:27:08,283 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:27:08,285 [INFO] Creating sequences
+2025-09-19 19:27:08,289 [INFO] Sequences complete
+2025-09-19 19:27:08,301 [INFO] Building model
+2025-09-19 19:27:08,372 [INFO] Model built
+2025-09-19 19:29:06,390 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:29:06,393 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 19:29:06,442 [INFO] Training LSTM-AE
+2025-09-19 19:29:06,453 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:29:06,454 [INFO] Creating sequences
+2025-09-19 19:29:06,458 [INFO] Sequences complete
+2025-09-19 19:29:06,471 [INFO] Building model
+2025-09-19 19:29:06,530 [INFO] Model built
+2025-09-19 19:31:04,469 [ERROR] Error processing anomaly_dataset2.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:31:04,472 [INFO] --------------- Ranguard Run Complete ---------------
+2025-09-19 19:32:08,492 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:32:08,564 [INFO] Training LSTM-AE
+2025-09-19 19:32:08,571 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:32:08,573 [INFO] Creating sequences
+2025-09-19 19:32:08,577 [INFO] Sequences complete
+2025-09-19 19:32:08,586 [INFO] Building model
+2025-09-19 19:32:08,689 [INFO] Model built
+2025-09-19 19:34:05,210 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:34:05,210 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 19:34:05,278 [INFO] Training LSTM-AE
+2025-09-19 19:34:05,292 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:34:05,294 [INFO] Creating sequences
+2025-09-19 19:34:05,299 [INFO] Sequences complete
+2025-09-19 19:34:05,311 [INFO] Building model
+2025-09-19 19:34:05,380 [INFO] Model built
+2025-09-19 19:34:46,203 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:34:46,267 [INFO] Training LSTM-AE
+2025-09-19 19:34:46,275 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:34:46,277 [INFO] Creating sequences
+2025-09-19 19:34:46,284 [INFO] Sequences complete
+2025-09-19 19:34:46,293 [INFO] Building model
+2025-09-19 19:34:46,441 [INFO] Model built
+2025-09-19 19:36:42,960 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:36:42,968 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 19:36:43,019 [INFO] Training LSTM-AE
+2025-09-19 19:36:43,026 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:36:43,027 [INFO] Creating sequences
+2025-09-19 19:36:43,032 [INFO] Sequences complete
+2025-09-19 19:36:43,041 [INFO] Building model
+2025-09-19 19:36:43,094 [INFO] Model built
+2025-09-19 19:40:12,531 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:40:12,586 [INFO] Training LSTM-AE
+2025-09-19 19:40:12,593 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:40:12,594 [INFO] Creating sequences
+2025-09-19 19:40:12,599 [INFO] Sequences complete
+2025-09-19 19:40:12,608 [INFO] Building model
+2025-09-19 19:40:12,701 [INFO] Model built
+2025-09-19 19:42:06,809 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:42:06,809 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 19:42:06,867 [INFO] Training LSTM-AE
+2025-09-19 19:42:06,876 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:42:06,878 [INFO] Creating sequences
+2025-09-19 19:42:06,883 [INFO] Sequences complete
+2025-09-19 19:42:06,896 [INFO] Building model
+2025-09-19 19:42:06,945 [INFO] Model built
+2025-09-19 19:44:12,515 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:44:12,515 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 19:44:12,576 [INFO] Training LSTM-AE
+2025-09-19 19:44:12,583 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:44:12,584 [INFO] Creating sequences
+2025-09-19 19:44:12,588 [INFO] Sequences complete
+2025-09-19 19:44:12,597 [INFO] Building model
+2025-09-19 19:44:12,651 [INFO] Model built
+2025-09-19 19:46:06,172 [ERROR] Error processing anomaly_dataset2.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 19:46:06,172 [INFO] --------------- Ranguard Run Complete ---------------
+2025-09-19 19:48:20,532 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:48:20,593 [INFO] Training LSTM-AE
+2025-09-19 19:48:20,600 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:48:20,601 [INFO] Creating sequences
+2025-09-19 19:48:20,606 [INFO] Sequences complete
+2025-09-19 19:48:20,617 [INFO] Building model
+2025-09-19 19:48:20,723 [INFO] Model built
+2025-09-19 19:55:47,893 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 19:55:47,967 [INFO] Training LSTM-AE
+2025-09-19 19:55:47,989 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 19:55:47,994 [INFO] Creating sequences
+2025-09-19 19:55:48,002 [INFO] Sequences complete
+2025-09-19 19:55:48,017 [INFO] Building model
+2025-09-19 19:55:48,263 [INFO] Model built
+2025-09-19 19:59:06,107 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-19 19:59:06,110 [INFO] would be plotting data
+2025-09-19 19:59:06,214 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,227 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,242 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,257 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,277 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,302 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,307 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,327 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,347 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,352 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,371 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,388 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,392 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,417 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,432 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,462 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,487 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,516 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,532 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,559 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,572 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,593 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,612 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,634 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,647 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,668 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,685 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,687 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,717 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,731 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,732 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,747 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,767 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,782 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,797 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,812 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,826 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,838 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,857 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,882 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,902 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,935 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,962 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:06,982 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,001 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,022 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,032 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,054 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,067 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,085 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,101 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,119 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,138 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,157 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,175 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,195 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,207 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,229 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,246 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,261 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,277 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,299 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,323 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,348 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,369 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,387 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,400 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,418 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,433 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,447 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,467 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,477 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,498 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,504 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,522 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,539 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,561 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,627 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,656 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,667 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,690 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,708 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,727 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,752 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,777 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,797 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,808 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,827 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,842 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,858 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,877 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,896 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,908 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,927 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,937 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,960 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,977 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:07,985 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,002 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,018 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,024 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,046 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,067 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,067 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,088 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,108 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,109 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,127 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,154 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,179 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,209 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,230 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,249 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,267 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,288 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,306 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,320 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,335 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,350 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,371 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,389 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,407 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,425 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,442 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,465 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,468 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,488 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,508 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,509 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,537 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,553 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,572 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,598 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,628 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,647 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,672 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,689 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,709 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,730 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,749 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,757 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,780 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,798 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,819 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,835 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,847 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,859 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,873 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,889 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,902 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,907 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,931 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,948 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,957 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:08,988 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,012 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,030 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,052 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,071 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,091 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,102 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,127 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,139 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,159 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,176 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,188 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,208 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,224 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,239 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,258 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,272 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,291 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,302 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,320 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,337 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,354 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,372 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,408 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,427 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,451 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,468 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,483 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,499 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,518 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,536 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,551 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,562 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,579 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,599 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,606 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,623 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,638 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,653 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,665 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,683 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,701 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,711 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,731 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,743 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,761 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,781 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,798 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,820 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,842 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,860 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,862 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,877 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,906 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,926 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,947 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,962 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:09,989 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:10,002 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:10,022 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:10,037 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:10,057 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:10,074 [INFO] Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2025-09-19 19:59:16,900 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 19:59:16,948 [INFO] Creating sequences
+2025-09-19 19:59:16,958 [INFO] Sequences complete
+2025-09-19 19:59:16,974 [INFO] Building model
+2025-09-19 19:59:17,083 [INFO] Model built
+2025-09-19 20:00:52,877 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 20:00:53,048 [INFO] Training LSTM-AE
+2025-09-19 20:00:53,057 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:00:53,058 [INFO] Creating sequences
+2025-09-19 20:00:53,071 [INFO] Sequences complete
+2025-09-19 20:00:53,112 [INFO] Building model
+2025-09-19 20:00:53,273 [INFO] Model built
+2025-09-19 20:02:04,224 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 20:02:04,307 [INFO] Training LSTM-AE
+2025-09-19 20:02:04,317 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:02:04,322 [INFO] Creating sequences
+2025-09-19 20:02:04,336 [INFO] Sequences complete
+2025-09-19 20:02:04,352 [INFO] Building model
+2025-09-19 20:02:04,512 [INFO] Model built
+2025-09-19 20:05:36,398 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-19 20:05:36,398 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 20:05:36,408 [INFO] Creating sequences
+2025-09-19 20:05:36,408 [INFO] Sequences complete
+2025-09-19 20:05:36,437 [INFO] Building model
+2025-09-19 20:05:36,518 [INFO] Model built
+2025-09-19 20:06:03,144 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 20:06:03,221 [INFO] Training LSTM-AE
+2025-09-19 20:06:03,231 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:06:03,234 [INFO] Creating sequences
+2025-09-19 20:06:03,244 [INFO] Sequences complete
+2025-09-19 20:06:03,260 [INFO] Building model
+2025-09-19 20:06:03,414 [INFO] Model built
+2025-09-19 20:09:03,471 [ERROR] Error processing anomaly_dataset.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 20:09:03,477 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 20:09:03,637 [INFO] Training LSTM-AE
+2025-09-19 20:09:03,652 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:09:03,658 [INFO] Creating sequences
+2025-09-19 20:09:03,677 [INFO] Sequences complete
+2025-09-19 20:09:03,697 [INFO] Building model
+2025-09-19 20:09:03,968 [INFO] Model built
+2025-09-19 20:12:08,121 [ERROR] Error processing anomaly_dataset1.csv:'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 20:12:08,127 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 20:12:08,199 [INFO] Training LSTM-AE
+2025-09-19 20:12:08,209 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:12:08,210 [INFO] Creating sequences
+2025-09-19 20:12:08,218 [INFO] Sequences complete
+2025-09-19 20:12:08,236 [INFO] Building model
+2025-09-19 20:12:08,311 [INFO] Model built
+2025-09-19 20:14:17,281 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 20:14:17,496 [INFO] Training LSTM-AE
+2025-09-19 20:14:17,522 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:14:17,567 [INFO] Creating sequences
+2025-09-19 20:14:17,597 [INFO] Sequences complete
+2025-09-19 20:14:17,641 [INFO] Building model
+2025-09-19 20:14:18,137 [INFO] Model built
+2025-09-19 20:17:58,258 [ERROR] Error processing anomaly_dataset.csv: 'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 20:17:58,268 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 20:17:58,318 [INFO] Training LSTM-AE
+2025-09-19 20:17:58,330 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:17:58,331 [INFO] Creating sequences
+2025-09-19 20:17:58,339 [INFO] Sequences complete
+2025-09-19 20:17:58,353 [INFO] Building model
+2025-09-19 20:17:58,429 [INFO] Model built
+2025-09-19 20:20:12,880 [ERROR] Error processing anomaly_dataset1.csv: 'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 20:20:12,885 [INFO] Processing file: anomaly_dataset2.csv
+2025-09-19 20:20:12,949 [INFO] Training LSTM-AE
+2025-09-19 20:20:12,962 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:20:12,964 [INFO] Creating sequences
+2025-09-19 20:20:12,973 [INFO] Sequences complete
+2025-09-19 20:20:12,989 [INFO] Building model
+2025-09-19 20:20:13,060 [INFO] Model built
+2025-09-19 20:22:03,059 [ERROR] Error processing anomaly_dataset2.csv: 'charmap' codec can't encode characters in position 23-42: character maps to <undefined>
+2025-09-19 20:22:03,059 [INFO] --------------- Ranguard Run Complete ---------------
+2025-09-19 20:23:32,681 [INFO] Processing file: anomaly_dataset.csv
+2025-09-19 20:23:32,927 [INFO] Training LSTM-AE
+2025-09-19 20:23:32,986 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:23:32,989 [INFO] Creating sequences
+2025-09-19 20:23:33,003 [INFO] Sequences complete
+2025-09-19 20:23:33,037 [INFO] Building model
+2025-09-19 20:23:33,212 [INFO] Model built
+2025-09-19 20:27:36,723 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-19 20:27:36,724 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 20:27:36,726 [INFO] Creating sequences
+2025-09-19 20:27:36,729 [INFO] Sequences complete
+2025-09-19 20:27:36,745 [INFO] Building model
+2025-09-19 20:27:36,829 [INFO] Model built
+2025-09-19 20:30:07,033 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 661
+2025-09-19 20:30:07,035 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 20:30:07,035 [INFO] Creating sequences
+2025-09-19 20:30:07,042 [INFO] Sequences complete
+2025-09-19 20:30:07,062 [INFO] Building model
+2025-09-19 20:30:07,152 [INFO] Model built
+2025-09-19 20:32:32,420 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 661
+2025-09-19 20:32:32,420 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 20:32:32,425 [INFO] Creating sequences
+2025-09-19 20:32:32,435 [INFO] Sequences complete
+2025-09-19 20:32:32,452 [INFO] Building model
+2025-09-19 20:32:32,528 [INFO] Model built
+2025-09-19 20:36:09,630 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 661
+2025-09-19 20:36:09,631 [INFO] Training on feature: RACH_FAIL
+2025-09-19 20:36:09,631 [INFO] Creating sequences
+2025-09-19 20:36:09,638 [INFO] Sequences complete
+2025-09-19 20:36:09,651 [INFO] Building model
+2025-09-19 20:36:09,718 [INFO] Model built
+2025-09-19 20:38:49,026 [INFO] Anomalies detected for feature RACH_FAIL: 661
+2025-09-19 20:38:49,028 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 20:38:49,028 [INFO] Creating sequences
+2025-09-19 20:38:49,038 [INFO] Sequences complete
+2025-09-19 20:38:49,059 [INFO] Building model
+2025-09-19 20:38:49,148 [INFO] Model built
+2025-09-19 20:41:27,790 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 661
+2025-09-19 20:41:27,790 [INFO] Training on feature: PRB_UTIL
+2025-09-19 20:41:27,790 [INFO] Creating sequences
+2025-09-19 20:41:27,800 [INFO] Sequences complete
+2025-09-19 20:41:27,824 [INFO] Building model
+2025-09-19 20:41:27,901 [INFO] Model built
+2025-09-19 20:43:47,869 [INFO] Anomalies detected for feature PRB_UTIL: 661
+2025-09-19 20:43:47,879 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:43:47,879 [INFO] Creating sequences
+2025-09-19 20:43:47,879 [INFO] Sequences complete
+2025-09-19 20:43:47,894 [INFO] Building model
+2025-09-19 20:43:47,956 [INFO] Model built
+2025-09-19 20:45:07,236 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 400
+2025-09-19 20:45:07,236 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 20:45:07,236 [INFO] Creating sequences
+2025-09-19 20:45:07,246 [INFO] Sequences complete
+2025-09-19 20:45:07,256 [INFO] Building model
+2025-09-19 20:45:07,321 [INFO] Model built
+2025-09-19 20:46:35,385 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 400
+2025-09-19 20:46:35,385 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 20:46:35,391 [INFO] Creating sequences
+2025-09-19 20:46:35,397 [INFO] Sequences complete
+2025-09-19 20:46:35,402 [INFO] Building model
+2025-09-19 20:46:35,461 [INFO] Model built
+2025-09-19 20:47:44,278 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 400
+2025-09-19 20:47:44,282 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 20:47:44,282 [INFO] Creating sequences
+2025-09-19 20:47:44,288 [INFO] Sequences complete
+2025-09-19 20:47:44,291 [INFO] Building model
+2025-09-19 20:47:44,352 [INFO] Model built
+2025-09-19 20:49:05,007 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 400
+2025-09-19 20:49:05,007 [INFO] Training on feature: RACH_FAIL
+2025-09-19 20:49:05,012 [INFO] Creating sequences
+2025-09-19 20:49:05,016 [INFO] Sequences complete
+2025-09-19 20:49:05,024 [INFO] Building model
+2025-09-19 20:49:05,084 [INFO] Model built
+2025-09-19 20:50:29,382 [INFO] Anomalies detected for feature RACH_FAIL: 400
+2025-09-19 20:50:29,382 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 20:50:29,382 [INFO] Creating sequences
+2025-09-19 20:50:29,393 [INFO] Sequences complete
+2025-09-19 20:50:29,401 [INFO] Building model
+2025-09-19 20:50:29,461 [INFO] Model built
+2025-09-19 20:51:56,181 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 400
+2025-09-19 20:51:56,181 [INFO] Training on feature: PRB_UTIL
+2025-09-19 20:51:56,181 [INFO] Creating sequences
+2025-09-19 20:51:56,188 [INFO] Sequences complete
+2025-09-19 20:51:56,197 [INFO] Building model
+2025-09-19 20:51:56,258 [INFO] Model built
+2025-09-19 20:53:18,509 [INFO] Anomalies detected for feature PRB_UTIL: 400
+2025-09-19 20:53:18,511 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 20:53:18,511 [INFO] Creating sequences
+2025-09-19 20:53:18,521 [INFO] Sequences complete
+2025-09-19 20:53:18,531 [INFO] Building model
+2025-09-19 20:53:18,591 [INFO] Model built
+2025-09-19 20:54:59,285 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 494
+2025-09-19 20:54:59,285 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 20:54:59,285 [INFO] Creating sequences
+2025-09-19 20:54:59,292 [INFO] Sequences complete
+2025-09-19 20:54:59,301 [INFO] Building model
+2025-09-19 20:54:59,367 [INFO] Model built
+2025-09-19 20:56:45,126 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 494
+2025-09-19 20:56:45,127 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 20:56:45,130 [INFO] Creating sequences
+2025-09-19 20:56:45,134 [INFO] Sequences complete
+2025-09-19 20:56:45,143 [INFO] Building model
+2025-09-19 20:56:45,202 [INFO] Model built
+2025-09-19 20:58:30,561 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 494
+2025-09-19 20:58:30,561 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 20:58:30,572 [INFO] Creating sequences
+2025-09-19 20:58:30,573 [INFO] Sequences complete
+2025-09-19 20:58:30,584 [INFO] Building model
+2025-09-19 20:58:30,645 [INFO] Model built
+2025-09-19 21:00:25,756 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 494
+2025-09-19 21:00:25,756 [INFO] Training on feature: RACH_FAIL
+2025-09-19 21:00:25,758 [INFO] Creating sequences
+2025-09-19 21:00:25,766 [INFO] Sequences complete
+2025-09-19 21:00:25,779 [INFO] Building model
+2025-09-19 21:00:25,866 [INFO] Model built
+2025-09-19 21:02:16,509 [INFO] Anomalies detected for feature RACH_FAIL: 494
+2025-09-19 21:02:16,509 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 21:02:16,509 [INFO] Creating sequences
+2025-09-19 21:02:16,517 [INFO] Sequences complete
+2025-09-19 21:02:16,527 [INFO] Building model
+2025-09-19 21:02:16,589 [INFO] Model built
+2025-09-19 21:04:13,773 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 494
+2025-09-19 21:04:13,773 [INFO] Training on feature: PRB_UTIL
+2025-09-19 21:04:13,778 [INFO] Creating sequences
+2025-09-19 21:04:13,783 [INFO] Sequences complete
+2025-09-19 21:04:13,788 [INFO] Building model
+2025-09-19 21:04:13,848 [INFO] Model built
+2025-09-19 21:06:06,998 [INFO] Anomalies detected for feature PRB_UTIL: 494
+2025-09-19 21:06:07,006 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 21:06:07,009 [INFO] Creating sequences
+2025-09-19 21:06:07,011 [INFO] Sequences complete
+2025-09-19 21:06:07,013 [INFO] Building model
+2025-09-19 21:06:07,068 [INFO] Model built
+2025-09-19 21:06:30,956 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 80
+2025-09-19 21:06:30,958 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 21:06:30,958 [INFO] Creating sequences
+2025-09-19 21:06:30,958 [INFO] Sequences complete
+2025-09-19 21:06:30,958 [INFO] Building model
+2025-09-19 21:06:31,023 [INFO] Model built
+2025-09-19 21:06:54,338 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 80
+2025-09-19 21:06:54,339 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 21:06:54,340 [INFO] Creating sequences
+2025-09-19 21:06:54,340 [INFO] Sequences complete
+2025-09-19 21:06:54,340 [INFO] Building model
+2025-09-19 21:06:54,400 [INFO] Model built
+2025-09-19 21:07:18,625 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 80
+2025-09-19 21:07:18,625 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 21:07:18,633 [INFO] Creating sequences
+2025-09-19 21:07:18,635 [INFO] Sequences complete
+2025-09-19 21:07:18,635 [INFO] Building model
+2025-09-19 21:07:18,705 [INFO] Model built
+2025-09-19 21:07:41,914 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 80
+2025-09-19 21:07:41,914 [INFO] Training on feature: RACH_FAIL
+2025-09-19 21:07:41,914 [INFO] Creating sequences
+2025-09-19 21:07:41,914 [INFO] Sequences complete
+2025-09-19 21:07:41,924 [INFO] Building model
+2025-09-19 21:07:42,024 [INFO] Model built
+2025-09-19 21:08:05,696 [INFO] Anomalies detected for feature RACH_FAIL: 80
+2025-09-19 21:08:05,706 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 21:08:05,706 [INFO] Creating sequences
+2025-09-19 21:08:05,706 [INFO] Sequences complete
+2025-09-19 21:08:05,706 [INFO] Building model
+2025-09-19 21:08:05,766 [INFO] Model built
+2025-09-19 21:08:28,417 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 80
+2025-09-19 21:08:28,417 [INFO] Training on feature: PRB_UTIL
+2025-09-19 21:08:28,426 [INFO] Creating sequences
+2025-09-19 21:08:28,427 [INFO] Sequences complete
+2025-09-19 21:08:28,427 [INFO] Building model
+2025-09-19 21:08:28,477 [INFO] Model built
+2025-09-19 21:08:51,097 [INFO] Anomalies detected for feature PRB_UTIL: 80
+2025-09-19 21:08:51,097 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 21:08:51,097 [INFO] Creating sequences
+2025-09-19 21:08:51,107 [INFO] Sequences complete
+2025-09-19 21:08:51,107 [INFO] Building model
+2025-09-19 21:08:51,167 [INFO] Model built
+2025-09-19 21:09:23,771 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 126
+2025-09-19 21:09:23,771 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 21:09:23,771 [INFO] Creating sequences
+2025-09-19 21:09:23,781 [INFO] Sequences complete
+2025-09-19 21:09:23,781 [INFO] Building model
+2025-09-19 21:09:23,841 [INFO] Model built
+2025-09-19 21:09:56,556 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 126
+2025-09-19 21:09:56,556 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 21:09:56,556 [INFO] Creating sequences
+2025-09-19 21:09:56,556 [INFO] Sequences complete
+2025-09-19 21:09:56,566 [INFO] Building model
+2025-09-19 21:09:56,616 [INFO] Model built
+2025-09-19 21:10:29,230 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 126
+2025-09-19 21:10:29,232 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 21:10:29,232 [INFO] Creating sequences
+2025-09-19 21:10:29,232 [INFO] Sequences complete
+2025-09-19 21:10:29,239 [INFO] Building model
+2025-09-19 21:10:29,290 [INFO] Model built
+2025-09-19 21:11:04,357 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 126
+2025-09-19 21:11:04,357 [INFO] Training on feature: RACH_FAIL
+2025-09-19 21:11:04,367 [INFO] Creating sequences
+2025-09-19 21:11:04,367 [INFO] Sequences complete
+2025-09-19 21:11:04,367 [INFO] Building model
+2025-09-19 21:11:04,427 [INFO] Model built
+2025-09-19 21:11:38,123 [INFO] Anomalies detected for feature RACH_FAIL: 126
+2025-09-19 21:11:38,123 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 21:11:38,123 [INFO] Creating sequences
+2025-09-19 21:11:38,123 [INFO] Sequences complete
+2025-09-19 21:11:38,133 [INFO] Building model
+2025-09-19 21:11:38,183 [INFO] Model built
+2025-09-19 21:12:11,878 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 126
+2025-09-19 21:12:11,878 [INFO] Training on feature: PRB_UTIL
+2025-09-19 21:12:11,878 [INFO] Creating sequences
+2025-09-19 21:12:11,878 [INFO] Sequences complete
+2025-09-19 21:12:11,878 [INFO] Building model
+2025-09-19 21:12:11,938 [INFO] Model built
+2025-09-19 21:12:46,185 [INFO] Anomalies detected for feature PRB_UTIL: 126
+2025-09-19 21:12:46,195 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 21:12:46,195 [INFO] Creating sequences
+2025-09-19 21:12:46,195 [INFO] Sequences complete
+2025-09-19 21:12:46,195 [INFO] Building model
+2025-09-19 21:12:46,265 [INFO] Model built
+2025-09-19 21:13:11,709 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 86
+2025-09-19 21:13:11,709 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 21:13:11,719 [INFO] Creating sequences
+2025-09-19 21:13:11,719 [INFO] Sequences complete
+2025-09-19 21:13:11,719 [INFO] Building model
+2025-09-19 21:13:11,785 [INFO] Model built
+2025-09-19 21:13:38,193 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 86
+2025-09-19 21:13:38,194 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 21:13:38,197 [INFO] Creating sequences
+2025-09-19 21:13:38,200 [INFO] Sequences complete
+2025-09-19 21:13:38,203 [INFO] Building model
+2025-09-19 21:13:38,270 [INFO] Model built
+2025-09-19 21:14:06,403 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 86
+2025-09-19 21:14:06,410 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 21:14:06,413 [INFO] Creating sequences
+2025-09-19 21:14:06,413 [INFO] Sequences complete
+2025-09-19 21:14:06,413 [INFO] Building model
+2025-09-19 21:14:06,474 [INFO] Model built
+2025-09-19 21:14:36,553 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 86
+2025-09-19 21:14:36,553 [INFO] Training on feature: RACH_FAIL
+2025-09-19 21:14:36,559 [INFO] Creating sequences
+2025-09-19 21:14:36,563 [INFO] Sequences complete
+2025-09-19 21:14:36,563 [INFO] Building model
+2025-09-19 21:14:36,624 [INFO] Model built
+2025-09-19 21:15:05,002 [INFO] Anomalies detected for feature RACH_FAIL: 86
+2025-09-19 21:15:05,002 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 21:15:05,002 [INFO] Creating sequences
+2025-09-19 21:15:05,002 [INFO] Sequences complete
+2025-09-19 21:15:05,011 [INFO] Building model
+2025-09-19 21:15:05,072 [INFO] Model built
+2025-09-19 21:15:33,120 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 86
+2025-09-19 21:15:33,120 [INFO] Training on feature: PRB_UTIL
+2025-09-19 21:15:33,120 [INFO] Creating sequences
+2025-09-19 21:15:33,120 [INFO] Sequences complete
+2025-09-19 21:15:33,130 [INFO] Building model
+2025-09-19 21:15:33,180 [INFO] Model built
+2025-09-19 21:16:01,388 [INFO] Anomalies detected for feature PRB_UTIL: 86
+2025-09-19 21:16:01,390 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 21:16:01,390 [INFO] Creating sequences
+2025-09-19 21:16:01,390 [INFO] Sequences complete
+2025-09-19 21:16:01,390 [INFO] Building model
+2025-09-19 21:16:01,458 [INFO] Model built
+2025-09-19 21:16:11,492 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 13
+2025-09-19 21:16:11,492 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 21:16:11,492 [INFO] Creating sequences
+2025-09-19 21:16:11,501 [INFO] Sequences complete
+2025-09-19 21:16:11,502 [INFO] Building model
+2025-09-19 21:16:11,552 [INFO] Model built
+2025-09-19 21:16:21,860 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 13
+2025-09-19 21:16:21,860 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 21:16:21,860 [INFO] Creating sequences
+2025-09-19 21:16:21,860 [INFO] Sequences complete
+2025-09-19 21:16:21,866 [INFO] Building model
+2025-09-19 21:16:21,926 [INFO] Model built
+2025-09-19 21:16:31,941 [INFO] Anomalies detected for feature AVE_NSA_USER_HOLDING_TIME: 13
+2025-09-19 21:16:31,941 [INFO] Training on feature: DL_DELAY_TOTAL_ms
+2025-09-19 21:16:31,941 [INFO] Creating sequences
+2025-09-19 21:16:31,941 [INFO] Sequences complete
+2025-09-19 21:16:31,941 [INFO] Building model
+2025-09-19 21:16:32,001 [INFO] Model built
+2025-09-19 21:16:41,913 [INFO] Anomalies detected for feature DL_DELAY_TOTAL_ms: 13
+2025-09-19 21:16:41,920 [INFO] Training on feature: RACH_FAIL
+2025-09-19 21:16:41,923 [INFO] Creating sequences
+2025-09-19 21:16:41,923 [INFO] Sequences complete
+2025-09-19 21:16:41,923 [INFO] Building model
+2025-09-19 21:16:41,983 [INFO] Model built
+2025-09-19 21:16:52,020 [INFO] Anomalies detected for feature RACH_FAIL: 13
+2025-09-19 21:16:52,020 [INFO] Training on feature: POWER_CONSUMED_KWH
+2025-09-19 21:16:52,026 [INFO] Creating sequences
+2025-09-19 21:16:52,026 [INFO] Sequences complete
+2025-09-19 21:16:52,026 [INFO] Building model
+2025-09-19 21:16:52,086 [INFO] Model built
+2025-09-19 21:17:04,474 [INFO] Anomalies detected for feature POWER_CONSUMED_KWH: 13
+2025-09-19 21:17:04,474 [INFO] Training on feature: PRB_UTIL
+2025-09-19 21:17:04,480 [INFO] Creating sequences
+2025-09-19 21:17:04,484 [INFO] Sequences complete
+2025-09-19 21:17:04,484 [INFO] Building model
+2025-09-19 21:17:04,595 [INFO] Model built
+2025-09-19 21:17:15,187 [INFO] Anomalies detected for feature PRB_UTIL: 13
+2025-09-19 21:17:15,187 [INFO] Outputting results
+2025-09-19 21:17:15,187 [INFO] Anomaly Detection Complete
+2025-09-19 21:17:15,210 [INFO] Sorting anomaly dataset
+2025-09-19 21:17:15,240 [INFO] Classifying dataset
+2025-09-19 21:17:15,240 [INFO] Classifying dataset
+2025-09-19 21:17:15,248 [INFO] Classifying dataset
+2025-09-19 21:17:15,248 [INFO] Classifying dataset
+2025-09-19 21:17:15,250 [INFO] Classifying dataset
+2025-09-19 21:17:15,250 [INFO] Classifying dataset
+2025-09-19 21:17:15,250 [INFO] Classifying dataset
+2025-09-19 21:17:15,250 [INFO] Classifying dataset
+2025-09-19 21:17:15,250 [INFO] Classifying dataset
+2025-09-19 21:17:15,258 [INFO] Classifying dataset
+2025-09-19 21:17:15,258 [INFO] Classifying dataset
+2025-09-19 21:17:15,258 [INFO] Classifying dataset
+2025-09-19 21:17:15,260 [INFO] Classifying dataset
+2025-09-19 21:17:15,260 [INFO] Classifying dataset
+2025-09-19 21:17:15,260 [INFO] Classifying dataset
+2025-09-19 21:17:15,260 [INFO] Classifying dataset
+2025-09-19 21:17:15,260 [INFO] Classifying dataset
+2025-09-19 21:17:15,268 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,270 [INFO] Classifying dataset
+2025-09-19 21:17:15,278 [INFO] Classifying dataset
+2025-09-19 21:17:15,280 [INFO] Classifying dataset
+2025-09-19 21:17:15,280 [INFO] Classifying dataset
+2025-09-19 21:17:15,280 [INFO] Classifying dataset
+2025-09-19 21:17:15,280 [INFO] Classifying dataset
+2025-09-19 21:17:15,280 [INFO] Classifying dataset
+2025-09-19 21:17:15,287 [INFO] Classifying dataset
+2025-09-19 21:17:15,288 [INFO] Classifying dataset
+2025-09-19 21:17:15,290 [INFO] Classifying dataset
+2025-09-19 21:17:15,290 [INFO] Classifying dataset
+2025-09-19 21:17:15,290 [INFO] Classifying dataset
+2025-09-19 21:17:15,290 [INFO] Classifying dataset
+2025-09-19 21:17:15,290 [INFO] Classifying dataset
+2025-09-19 21:17:15,298 [INFO] Classifying dataset
+2025-09-19 21:17:15,298 [INFO] Classifying dataset
+2025-09-19 21:17:15,298 [INFO] Classifying dataset
+2025-09-19 21:17:15,300 [INFO] Classifying dataset
+2025-09-19 21:17:15,300 [INFO] Classifying dataset
+2025-09-19 21:17:15,300 [INFO] Classifying dataset
+2025-09-19 21:17:15,300 [INFO] Classifying dataset
+2025-09-19 21:17:15,307 [INFO] Classifying dataset
+2025-09-19 21:17:15,308 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,310 [INFO] Classifying dataset
+2025-09-19 21:17:15,318 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,320 [INFO] Classifying dataset
+2025-09-19 21:17:15,328 [INFO] Classifying dataset
+2025-09-19 21:17:15,328 [INFO] Classifying dataset
+2025-09-19 21:17:15,330 [INFO] Classifying dataset
+2025-09-19 21:17:15,330 [INFO] Classifying dataset
+2025-09-19 21:17:15,330 [INFO] Classifying dataset
+2025-09-19 21:17:15,330 [INFO] Classifying dataset
+2025-09-19 21:17:15,330 [INFO] Classifying dataset
+2025-09-19 21:17:15,338 [INFO] Classifying dataset
+2025-09-19 21:17:15,338 [INFO] Classifying dataset
+2025-09-19 21:17:15,340 [INFO] Classifying dataset
+2025-09-19 21:17:15,340 [INFO] Classifying dataset
+2025-09-19 21:17:15,340 [INFO] Classifying dataset
+2025-09-19 21:17:15,340 [INFO] Classifying dataset
+2025-09-19 21:17:15,347 [INFO] Classifying dataset
+2025-09-19 21:17:15,348 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,350 [INFO] Classifying dataset
+2025-09-19 21:17:15,358 [INFO] Classifying dataset
+2025-09-19 21:17:15,360 [INFO] Classifying dataset
+2025-09-19 21:17:15,360 [INFO] Classifying dataset
+2025-09-19 21:17:15,360 [INFO] Classifying dataset
+2025-09-19 21:17:15,360 [INFO] Classifying dataset
+2025-09-19 21:17:15,368 [INFO] Classifying dataset
+2025-09-19 21:17:15,370 [INFO] Classifying dataset
+2025-09-19 21:17:15,370 [INFO] Classifying dataset
+2025-09-19 21:17:15,370 [INFO] Classifying dataset
+2025-09-19 21:17:15,375 [INFO] Classifying dataset
+2025-09-19 21:17:15,378 [INFO] Classifying dataset
+2025-09-19 21:17:15,378 [INFO] Classifying dataset
+2025-09-19 21:17:15,380 [INFO] Classifying dataset
+2025-09-19 21:17:15,380 [INFO] Classifying dataset
+2025-09-19 21:17:15,380 [INFO] Classifying dataset
+2025-09-19 21:17:15,380 [INFO] Classifying dataset
+2025-09-19 21:17:15,380 [INFO] Classifying dataset
+2025-09-19 21:17:15,388 [INFO] Classifying dataset
+2025-09-19 21:17:15,388 [INFO] Classifying dataset
+2025-09-19 21:17:15,390 [INFO] Classifying dataset
+2025-09-19 21:17:15,390 [INFO] Classifying dataset
+2025-09-19 21:17:15,390 [INFO] Classifying dataset
+2025-09-19 21:17:15,390 [INFO] Classifying dataset
+2025-09-19 21:17:15,390 [INFO] Classifying dataset
+2025-09-19 21:17:15,398 [INFO] Classifying dataset
+2025-09-19 21:17:15,398 [INFO] Classifying dataset
+2025-09-19 21:17:15,400 [INFO] Classifying dataset
+2025-09-19 21:17:15,400 [INFO] Classifying dataset
+2025-09-19 21:17:15,400 [INFO] Classifying dataset
+2025-09-19 21:17:15,400 [INFO] Classifying dataset
+2025-09-19 21:17:15,400 [INFO] Classifying dataset
+2025-09-19 21:17:15,408 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,410 [INFO] Classifying dataset
+2025-09-19 21:17:15,418 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,420 [INFO] Classifying dataset
+2025-09-19 21:17:15,428 [INFO] Classifying dataset
+2025-09-19 21:17:15,428 [INFO] Classifying dataset
+2025-09-19 21:17:15,430 [INFO] Classifying dataset
+2025-09-19 21:17:15,430 [INFO] Classifying dataset
+2025-09-19 21:17:15,430 [INFO] Classifying dataset
+2025-09-19 21:17:15,430 [INFO] Classifying dataset
+2025-09-19 21:17:15,430 [INFO] Classifying dataset
+2025-09-19 21:17:15,438 [INFO] Classifying dataset
+2025-09-19 21:17:15,438 [INFO] Classifying dataset
+2025-09-19 21:17:15,440 [INFO] Classifying dataset
+2025-09-19 21:17:15,440 [INFO] Classifying dataset
+2025-09-19 21:17:15,440 [INFO] Classifying dataset
+2025-09-19 21:17:15,440 [INFO] Classifying dataset
+2025-09-19 21:17:15,440 [INFO] Classifying dataset
+2025-09-19 21:17:15,448 [INFO] Classifying dataset
+2025-09-19 21:17:15,448 [INFO] Classifying dataset
+2025-09-19 21:17:15,450 [INFO] Classifying dataset
+2025-09-19 21:17:15,450 [INFO] Classifying dataset
+2025-09-19 21:17:15,450 [INFO] Classifying dataset
+2025-09-19 21:17:15,450 [INFO] Classifying dataset
+2025-09-19 21:17:15,450 [INFO] Classifying dataset
+2025-09-19 21:17:15,458 [INFO] Classifying dataset
+2025-09-19 21:17:15,458 [INFO] Classifying dataset
+2025-09-19 21:17:15,460 [INFO] Classifying dataset
+2025-09-19 21:17:15,460 [INFO] Classifying dataset
+2025-09-19 21:17:15,460 [INFO] Classifying dataset
+2025-09-19 21:17:15,460 [INFO] Classifying dataset
+2025-09-19 21:17:15,460 [INFO] Classifying dataset
+2025-09-19 21:17:15,468 [INFO] Classifying dataset
+2025-09-19 21:17:15,468 [INFO] Classifying dataset
+2025-09-19 21:17:15,470 [INFO] Classifying dataset
+2025-09-19 21:17:15,470 [INFO] Classifying dataset
+2025-09-19 21:17:15,470 [INFO] Classifying dataset
+2025-09-19 21:17:15,470 [INFO] Classifying dataset
+2025-09-19 21:17:15,470 [INFO] Classifying dataset
+2025-09-19 21:17:15,478 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,480 [INFO] Classifying dataset
+2025-09-19 21:17:15,488 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,490 [INFO] Classifying dataset
+2025-09-19 21:17:15,498 [INFO] Classifying dataset
+2025-09-19 21:17:15,499 [INFO] Classifying dataset
+2025-09-19 21:17:15,501 [INFO] Classifying dataset
+2025-09-19 21:17:15,502 [INFO] Classifying dataset
+2025-09-19 21:17:15,504 [INFO] Classifying dataset
+2025-09-19 21:17:15,505 [INFO] Classifying dataset
+2025-09-19 21:17:15,506 [INFO] Classifying dataset
+2025-09-19 21:17:15,508 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,510 [INFO] Classifying dataset
+2025-09-19 21:17:15,518 [INFO] Classifying dataset
+2025-09-19 21:17:15,520 [INFO] Classifying dataset
+2025-09-19 21:17:15,520 [INFO] Classifying dataset
+2025-09-19 21:17:15,520 [INFO] Classifying dataset
+2025-09-19 21:17:15,520 [INFO] Classifying dataset
+2025-09-19 21:17:15,520 [INFO] Classifying dataset
+2025-09-19 21:17:15,527 [INFO] Classifying dataset
+2025-09-19 21:17:15,528 [INFO] Classifying dataset
+2025-09-19 21:17:15,530 [INFO] Classifying dataset
+2025-09-19 21:17:15,530 [INFO] Classifying dataset
+2025-09-19 21:17:15,530 [INFO] Classifying dataset
+2025-09-19 21:17:15,530 [INFO] Classifying dataset
+2025-09-19 21:17:15,530 [INFO] Classifying dataset
+2025-09-19 21:17:15,538 [INFO] Classifying dataset
+2025-09-19 21:17:15,540 [INFO] Classifying dataset
+2025-09-19 21:17:15,540 [INFO] Classifying dataset
+2025-09-19 21:17:15,540 [INFO] Classifying dataset
+2025-09-19 21:17:15,540 [INFO] Classifying dataset
+2025-09-19 21:17:15,548 [INFO] Classifying dataset
+2025-09-19 21:17:15,550 [INFO] Classifying dataset
+2025-09-19 21:17:15,550 [INFO] Classifying dataset
+2025-09-19 21:17:15,550 [INFO] Classifying dataset
+2025-09-19 21:17:15,550 [INFO] Classifying dataset
+2025-09-19 21:17:15,558 [INFO] Classifying dataset
+2025-09-19 21:17:15,560 [INFO] Classifying dataset
+2025-09-19 21:17:15,560 [INFO] Classifying dataset
+2025-09-19 21:17:15,560 [INFO] Classifying dataset
+2025-09-19 21:17:15,560 [INFO] Classifying dataset
+2025-09-19 21:17:15,568 [INFO] Classifying dataset
+2025-09-19 21:17:15,570 [INFO] Classifying dataset
+2025-09-19 21:17:15,570 [INFO] Classifying dataset
+2025-09-19 21:17:15,570 [INFO] Classifying dataset
+2025-09-19 21:17:15,578 [INFO] Classifying dataset
+2025-09-19 21:17:15,578 [INFO] Classifying dataset
+2025-09-19 21:17:15,580 [INFO] Classifying dataset
+2025-09-19 21:17:15,580 [INFO] Classifying dataset
+2025-09-19 21:17:15,580 [INFO] Classifying dataset
+2025-09-19 21:17:15,580 [INFO] Classifying dataset
+2025-09-19 21:17:15,588 [INFO] Classifying dataset
+2025-09-19 21:17:15,588 [INFO] Classifying dataset
+2025-09-19 21:17:15,590 [INFO] Classifying dataset
+2025-09-19 21:17:15,590 [INFO] Classifying dataset
+2025-09-19 21:17:15,590 [INFO] Classifying dataset
+2025-09-19 21:17:15,598 [INFO] Classifying dataset
+2025-09-19 21:17:15,600 [INFO] Classifying dataset
+2025-09-19 21:17:15,600 [INFO] Classifying dataset
+2025-09-19 21:17:15,600 [INFO] Classifying dataset
+2025-09-19 21:17:15,608 [INFO] Classifying dataset
+2025-09-19 21:17:15,608 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,610 [INFO] Classifying dataset
+2025-09-19 21:17:15,618 [INFO] Classifying dataset
+2025-09-19 21:17:15,618 [INFO] Classifying dataset
+2025-09-19 21:17:15,620 [INFO] Classifying dataset
+2025-09-19 21:17:15,620 [INFO] Classifying dataset
+2025-09-19 21:17:15,620 [INFO] Classifying dataset
+2025-09-19 21:17:15,620 [INFO] Classifying dataset
+2025-09-19 21:17:15,628 [INFO] Classifying dataset
+2025-09-19 21:17:15,630 [INFO] Classifying dataset
+2025-09-19 21:17:15,630 [INFO] Classifying dataset
+2025-09-19 21:17:15,630 [INFO] Classifying dataset
+2025-09-19 21:17:15,630 [INFO] Classifying dataset
+2025-09-19 21:17:15,635 [INFO] Classifying dataset
+2025-09-19 21:17:15,638 [INFO] Classifying dataset
+2025-09-19 21:17:15,638 [INFO] Classifying dataset
+2025-09-19 21:17:15,640 [INFO] Classifying dataset
+2025-09-19 21:17:15,640 [INFO] Classifying dataset
+2025-09-19 21:17:15,640 [INFO] Classifying dataset
+2025-09-19 21:17:15,640 [INFO] Classifying dataset
+2025-09-19 21:17:15,640 [INFO] Classifying dataset
+2025-09-19 21:17:15,648 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,650 [INFO] Classifying dataset
+2025-09-19 21:17:15,658 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,660 [INFO] Classifying dataset
+2025-09-19 21:17:15,668 [INFO] Classifying dataset
+2025-09-19 21:17:15,670 [INFO] Classifying dataset
+2025-09-19 21:17:15,750 [INFO] Finished classifying: anomaly_dataset.csv
+2025-09-19 21:17:15,758 [INFO] Processing file: anomaly_dataset1.csv
+2025-09-19 21:17:15,900 [INFO] Training LSTM-AE
+2025-09-19 21:17:15,910 [INFO] Training on feature: DL_VOL_TX_NSA_TOTAL_bytes
+2025-09-19 21:17:15,910 [INFO] Creating sequences
+2025-09-19 21:17:15,920 [INFO] Sequences complete
+2025-09-19 21:17:15,930 [INFO] Building model
+2025-09-19 21:17:15,990 [INFO] Model built
+2025-09-19 21:20:16,212 [INFO] Anomalies detected for feature DL_VOL_TX_NSA_TOTAL_bytes: 661
+2025-09-19 21:20:16,212 [INFO] Training on feature: AVE_NUMBER_OF_NSA_USERS
+2025-09-19 21:20:16,212 [INFO] Creating sequences
+2025-09-19 21:20:16,222 [INFO] Sequences complete
+2025-09-19 21:20:16,232 [INFO] Building model
+2025-09-19 21:20:16,292 [INFO] Model built
+2025-09-19 21:23:13,108 [INFO] Anomalies detected for feature AVE_NUMBER_OF_NSA_USERS: 661
+2025-09-19 21:23:13,111 [INFO] Training on feature: AVE_NSA_USER_HOLDING_TIME
+2025-09-19 21:23:13,113 [INFO] Creating sequences
+2025-09-19 21:23:13,119 [INFO] Sequences complete
+2025-09-19 21:23:13,132 [INFO] Building model
+2025-09-19 21:23:13,203 [INFO] Model built
